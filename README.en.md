@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Itegin Baltabaev 👋
+# Hi, I'm Itegin 👋
 
 **Linux & Monitoring Engineer**
 Moscow, Russia · open to remote infrastructure / DevOps roles

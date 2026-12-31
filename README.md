@@ -1,6 +1,6 @@
 <div align="center">
 
-# Привет, я Itegin Baltabaev 👋
+# Привет, я Айтегин 👋
 
 **Linux & Monitoring Engineer**
 Москва, Россия · открыт к удалённым инфраструктурным / DevOps-ролям
